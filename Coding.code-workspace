@@ -1,0 +1,36 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../../xampp/htdocs/ARYAVS"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"ostream": "cpp",
+			"string": "cpp",
+			"ctype.h": "c",
+			"iostream": "cpp"
+		},
+		"sqltools.connections": [
+			{
+				"mysqlOptions": {
+					"authProtocol": "xprotocol",
+					"enableSsl": "Disabled"
+				},
+				"previewLimit": 50,
+				"server": "localhost",
+				"port": 33060,
+				"driver": "MySQL",
+				"name": "Arya Local",
+				"database": "company",
+				"username": "root",
+				"password": "Arya#2004",
+				"connectionTimeout": 30
+			}
+		],
+		"liveServer.settings.multiRootWorkspaceName": "Coding"
+	}
+}
